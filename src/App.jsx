@@ -74,6 +74,8 @@ export default function App() {
             </a>{' '}
             (<a href="https://sketchfab.com/RCraig">Robert Craig</a>),{' '}
             <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, 크기 및 재질 수정
+            <br />
+            Salomon과 관련 없는 개인 프로젝트입니다.
           </footer>
         }
       />

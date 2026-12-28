@@ -89,7 +89,7 @@ body {
 
   /* 맨 아래 출처 표기와 겹치지 않게 올림 */
   #outro {
-    padding-bottom: 18svh;
+    padding-bottom: max(18svh, 144px);
   }
 }
 
