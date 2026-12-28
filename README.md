@@ -2,6 +2,8 @@
 
 어두운 전시실의 유리 진열장에 놓인 신발을 둘러보는 3D 제품 소개 페이지입니다.
 
+**바로 보기: https://tomj829.github.io/3d-showcase/**
+
 ![첫 화면](docs/screenshot.png)
 
 ## 기능
@@ -27,6 +29,10 @@ npm run dev
 ```
 
 브라우저에서 http://localhost:5173 을 엽니다. 배포용 빌드는 `npm run build`로 만들며 `dist` 폴더에 생성됩니다.
+
+## 배포
+
+`main` 브랜치에 푸시하면 GitHub Actions가 빌드해 GitHub Pages에 자동으로 배포합니다.
 
 ## 수정할 때 볼 파일
 
